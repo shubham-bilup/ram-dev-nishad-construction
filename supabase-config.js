@@ -1,8 +1,8 @@
 'use strict';
 
 window.SUPABASE_CONFIG = {
-  url: '',
-  anonKey: ''
+  url: 'https://ukxjqbcnmrmlzxfnaqyc.supabase.co',
+  anonKey: 'sb_publishable_1Ts-KPzEe08YCxhLKxlycg_lAH3EPid'
 };
 
 (() => {
