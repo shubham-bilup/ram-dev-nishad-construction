@@ -58,3 +58,41 @@ body{overflow-x:hidden}
 @keyframes heroReveal{from{transform:scale(1.09);filter:brightness(.75)}to{transform:scale(1.015);filter:brightness(1)}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 @media(max-width:780px){.page-hero{min-height:350px}.page-intro{padding:78px 0}.page-intro-grid{grid-template-columns:1fr;gap:35px}.stats-grid{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat{border-bottom:1px solid rgba(255,255,255,.12);padding:28px}.detail-grid{grid-template-columns:1fr}.project-card,.project-card:nth-child(3){grid-column:span 12;min-height:380px}.cta-band .shell{align-items:flex-start;flex-direction:column}.form{transform:none}}
+.managed-project-card{position:relative;grid-column:span 6;min-height:420px;overflow:hidden;background:#273331;color:white;box-shadow:0 20px 45px rgba(28,38,36,.14);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.managed-project-card:hover{transform:translateY(-8px);box-shadow:0 30px 55px rgba(28,38,36,.22)}
+.managed-project-card:nth-child(3n){grid-column:span 12;min-height:500px}
+.managed-project-card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.managed-project-card:hover>img{transform:scale(1.04)}
+.managed-project-card:after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(0deg,rgba(10,16,15,.94),transparent);pointer-events:none}
+.managed-project-content{position:absolute;z-index:1;left:32px;right:32px;bottom:30px}
+.managed-project-content small{color:#e1bd86;font-size:10px;font-weight:800;letter-spacing:.14em}
+.managed-project-content h3{font-size:clamp(27px,4vw,43px);margin:12px 0}
+.managed-project-content p{max-width:660px;color:#e2e5e1;line-height:1.7}
+.work-note:empty{display:none}
+.admin-page{padding:75px 0 110px;background:#f4f1e9;min-height:70vh}
+.admin-heading{max-width:760px;margin-bottom:38px}
+.admin-heading h1{font-size:clamp(54px,8vw,92px);margin:14px 0}
+.admin-heading h1 em{color:#ae7f4d}
+.admin-heading p{max-width:580px;color:#65706d;line-height:1.8}
+.admin-status{min-height:24px;color:#44554e;font-size:13px;font-weight:600;margin:0 0 18px}
+.admin-status.is-error{color:#9b3429}
+.admin-panel{max-width:860px;background:#fff;padding:34px;box-shadow:0 18px 50px rgba(25,36,33,.08);margin:0 0 42px}
+.admin-panel h2,.admin-section h2,.admin-dashboard-heading h2{font:800 25px/1.15 Manrope,sans-serif;letter-spacing:-.04em;margin:0 0 25px}
+.admin-panel label{display:block;font-size:10px;font-weight:800;letter-spacing:.1em;margin:18px 0 8px}
+.admin-panel input:not([type=checkbox]),.admin-panel textarea{width:100%;padding:13px 14px;border:1px solid #d4d8d4;background:#f8f9f6;color:#222}
+.admin-panel textarea{resize:vertical}
+.admin-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.admin-checkbox{display:flex!important;align-items:center;gap:10px;letter-spacing:0!important;font-size:12px!important}
+.admin-checkbox input{accent-color:#a57844}
+.admin-actions,.admin-dashboard-heading,.admin-record-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.button-ghost-dark{background:transparent;border-color:#87908b;color:#202a29}
+.admin-dashboard-heading{max-width:860px;justify-content:space-between;margin:55px 0 25px}
+.admin-section{max-width:1000px;margin:55px 0}
+.admin-help{font-size:13px;color:#68736f}
+.admin-record-list{display:grid;gap:10px}
+.admin-record{display:flex;justify-content:space-between;align-items:center;gap:18px;background:#fff;padding:20px 22px;box-shadow:0 8px 25px rgba(25,36,33,.045)}
+.admin-record strong,.admin-record small{display:block}
+.admin-record strong{font-size:14px}.admin-record small{font-size:11px;color:#67716d;margin-top:6px}
+.admin-record p{font-size:13px;line-height:1.6;color:#66706c;margin:8px 0 0}
+.admin-record .button{padding:12px 14px;font-size:9px}
+@media(max-width:780px){.managed-project-card,.managed-project-card:nth-child(3n){grid-column:span 12;min-height:380px}.admin-page{padding:55px 0 75px}.admin-panel{padding:24px}.admin-form-grid{grid-template-columns:1fr}.admin-record{align-items:flex-start;flex-direction:column}.admin-record-actions{width:100%}}

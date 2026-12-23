@@ -6,7 +6,9 @@
   <title>Projects | Ram Dev Nishad Construction</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="supabase-config.js" defer></script><script src="script.js" defer></script><script src="dynamic-site.js" defer></script>
 </head>
 <body id="top">
 <div class="top"><div class="shell"><span>RESIDENTIAL CONSTRUCTION · BHARATKUND, AYODHYA</span><a href="tel:+919651887745">+91 96518 87745 <b>↗</b></a></div></div>
@@ -14,7 +16,7 @@
 <main>
   <section class="page-hero" style="--page-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=1800&amp;q=85')"><div class="shell"><span class="breadcrumb">HOME / PROJECTS</span><h1>THE WORK.<br><em>THE STANDARD.</em></h1></div></section>
   <section class="page-intro"><div class="shell page-intro-grid"><div><span class="label">PROJECT GALLERY</span><h2 class="reveal">A PLACE FOR<br><em>REAL STORIES.</em></h2></div><div class="reveal"><p>This gallery is ready for genuine site photographs. Until real project images are available, the cards below clearly identify representative project categories rather than showing false completed-work claims.</p></div></div></section>
-  <section class="section work"><div class="shell"><div class="project-grid">
+  <section class="section work"><div class="shell"><p id="projectGalleryStatus" class="work-note" role="status" aria-live="polite"></p><div class="project-grid" id="projectGallery">
     <article class="project-card reveal" data-tilt style="--project-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85')"><div class="project-card-inner"><small>PROJECT STORY / 01</small><h3>Residential construction</h3><span>Representative image</span></div></article>
     <article class="project-card reveal" data-tilt style="--project-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&amp;fit=crop&amp;w=1200&amp;q=85')"><div class="project-card-inner"><small>PROJECT STORY / 02</small><h3>Construction progress</h3><span>Representative image</span></div></article>
     <article class="project-card reveal" data-tilt style="--project-image:url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&amp;fit=crop&amp;w=1800&amp;q=85')"><div class="project-card-inner"><small>YOUR PROJECT / NEXT</small><h3>Bring your vision to the site.</h3><span>Discuss scope and requirements</span></div></article>

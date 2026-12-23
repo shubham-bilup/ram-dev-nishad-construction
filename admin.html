@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171c1d"><meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Private content management for Ram Dev Nishad Construction.">
+  <title>Website Admin | Ram Dev Nishad Construction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="supabase-config.js" defer></script><script src="admin.js" defer></script>
+</head>
+<body id="top">
+<div class="top"><div class="shell"><span>WEBSITE CONTENT MANAGEMENT</span><a href="index.html">BACK TO WEBSITE ↗</a></div></div>
+<header class="header"><div class="shell navigation"><a class="brand" href="index.html"><span class="brand-symbol">RN<span>.</span></span><span class="brand-type">RAM DEV NISHAD<small>CONSTRUCTION</small></span></a><a class="nav-contact" href="index.html">VIEW WEBSITE <span>↗</span></a></div></header>
+<main class="admin-page">
+  <div class="shell">
+    <div class="admin-heading"><span class="label">PRIVATE ADMIN AREA</span><h1>MANAGE THE<br><em>WEBSITE.</em></h1><p>Sign in with the administrator account to update project stories and review incoming enquiries.</p></div>
+    <p id="adminStatus" class="admin-status" role="status" aria-live="polite"></p>
+    <section id="adminLoginPanel" class="admin-panel">
+      <h2>ADMIN SIGN IN</h2>
+      <form id="adminLoginForm">
+        <label for="adminEmail">EMAIL</label><input id="adminEmail" name="email" type="email" autocomplete="username" required>
+        <label for="adminPassword">PASSWORD</label><input id="adminPassword" name="password" type="password" autocomplete="current-password" required>
+        <button class="button button-dark" type="submit">SIGN IN <span>↗</span></button>
+      </form>
+    </section>
+    <section id="adminDashboard" class="admin-dashboard" hidden>
+      <div class="admin-dashboard-heading"><h2>CONTENT & ENQUIRIES</h2><button id="adminSignOut" class="button button-ghost-dark" type="button">SIGN OUT</button></div>
+      <form id="adminProjectForm" class="admin-panel">
+        <input id="projectId" type="hidden">
+        <h2>PROJECT STORY</h2>
+        <div class="admin-form-grid">
+          <div><label for="projectTitle">TITLE *</label><input id="projectTitle" name="title" maxlength="120" required></div>
+          <div><label for="projectCategory">CATEGORY *</label><input id="projectCategory" name="category" maxlength="80" placeholder="e.g. Residential construction" required></div>
+        </div>
+        <label for="projectDescription">DESCRIPTION</label><textarea id="projectDescription" name="description" rows="3" maxlength="1200"></textarea>
+        <label for="projectImage">IMAGE URL (HTTPS)</label><input id="projectImage" name="imageUrl" type="url" placeholder="https://...">
+        <label class="admin-checkbox"><input name="published" type="checkbox"> Publish this story on the public projects page</label>
+        <div class="admin-actions"><button class="button button-dark" type="submit">SAVE PROJECT</button><button id="resetProjectForm" class="button button-ghost-dark" type="button">CLEAR</button></div>
+      </form>
+      <section class="admin-section"><h2>PROJECTS</h2><div id="adminProjectList" class="admin-record-list"></div></section>
+      <section class="admin-section"><h2>INCOMING ENQUIRIES</h2><p class="admin-help">Only administrators can view these contact details.</p><div id="adminLeadList" class="admin-record-list"></div></section>
+    </section>
+  </div>
+</main>
+<footer class="footer"><div class="shell footer-bottom"><span>© <span id="year"></span> RAM DEV NISHAD CONSTRUCTION</span><span>PRIVATE ADMIN AREA</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
